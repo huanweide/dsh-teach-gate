@@ -1,0 +1,6 @@
+# dsh-teach-gate bundle patch：把教学门禁作为独立 Host 插件插入当前 profile。
+# 与其它插件隔离；卸载本包即移除，不改任何内置程序或既有插件。
+- insert:
+    - id: dsh-teach-gate
+      name: 'dsh-teach-gate'
+      config: {}

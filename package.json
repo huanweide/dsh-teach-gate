@@ -1,0 +1,51 @@
+{
+  "name": "dsh-teach-gate",
+  "version": "0.1.0",
+  "description": "DSH 原生教学门禁：把真实用户作答、工具拒绝与最终可见文本接入共享教学引擎，未复述通过前锁定改写类工具。",
+  "license": "MIT",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huanweide/dsh-teach-gate.git"
+  },
+  "homepage": "https://github.com/huanweide/dsh-teach-gate#readme",
+  "bugs": {
+    "url": "https://github.com/huanweide/dsh-teach-gate/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "teaching",
+    "guardrail"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "main": "./index.js",
+  "exports": {
+    ".": "./index.js",
+    "./lib/core": "./lib/core.js",
+    "./lib/engine": "./lib/engine.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.19",
+    "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "dependencies": {}
+}

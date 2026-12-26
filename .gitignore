@@ -1,0 +1,12 @@
+node_modules/
+pnpm-lock.yaml
+*.log
+.env
+.env.*
+_work/
+coverage/
+.DS_Store
+Thumbs.db
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
